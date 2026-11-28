@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en-us">
+	<head>
+		<meta charset="utf-8" />
+		<title>Site Plan</title>
+		<link type="text/css" rel="stylesheet" href="styles/site-plan.css" />
+	</head>
+
+	<body>
+		<header>
+			<h1>Learn Amharic Project Plan</h1>
+			<h2>Ryan Lee</h2>
+			<h2>WDD 131-A1</h2>
+		</header>
+		<main>
+			
+			<hr />
+			<h2>Overview</h2>
+			<h3>Purpose</h3>
+			<p>
+                The purpose of this site is to help people learn the basics of the Amharic language, 
+                starting with the most fundamental things, such as the alphabet and basic greetings, 
+                phrases, and vocabulary.
+            </p>
+
+			<h3>Audience</h3>
+			<p>
+                The intended audience consists primarily of English-speaking beginners 
+                who are interested in learning Amharic, particularly people interested 
+                in Ethiopian language and culture. This includes travelers, students, 
+                people with Ethiopian friends or family, and anyone interested in 
+                exploring a new language.<br><br>
+            
+                The website will assume little to no prior knowledge of Amharic. Lessons 
+                will provide English translations, pronunciation guides, and clear 
+                instructions so that beginners can follow along without feeling overwhelmed.
+            </p>
+
+			<h3>Dynamic elements</h3>
+			<p>
+                JavaScript will be used to make the website interactive and provide 
+                users with opportunities to practice Amharic.<br><br>
+            
+                The application will use JavaScript objects and arrays to organize 
+                information about Fidel characters, vocabulary, and quiz questions.
+            </p>
+
+			<hr />
+			<h2>Branding</h2>
+			<h3>Website Logo</h3>
+			<!-- Replace this with some sort of logo for your site.  A logo can be as simple as the name of your site in a nice font :) -->
+			<img src="images/logo.png" alt="Logo image" />
+			<hr />
+			<h2>Style Guide</h2>
+
+			<h3>Color Palette</h3>
+			<!--  The colors you choose for a website are one of the most important decisions you will make. Follow the instructions on the activity in iLearn then return and replace the color codes below with the hex color codes (the 6 digit numbers that show at the bottom of each color) for the colors you have chosen below.  You should have at least 2 colors but do not have to fill in all 4 if you do not need them.  -->
+
+			<a href="https://coolors.co/245b4a-d9a441-b85c38-faf7f0" target="_blank">
+                Palette URL
+            </a>
+
+			<table class="colors">
+				<tbody>
+					<tr>
+						<th>Primary</th>
+						<th>Secondary</th>
+						<th>Accent 1</th>
+						<th>Accent 2</th>
+					</tr>
+					
+					<tr>
+						<td class="primary">#245B4A</td>
+						<td class="secondary">#D9A441</td>
+						<td class="accent1">#B85C38</td>
+						<td class="accent2">#FAF7F0</td>
+					</tr>
+				</tbody>
+			</table>
+
+			
+
+			<h3>Pseudocode for your project</h3>
+
+            <h4>1. Initialize Application</h4>
+            <ol>
+                <li>Load the website and its JavaScript files.</li>
+                <li>Select the necessary HTML elements using DOM selectors.</li>
+                <li>Load the arrays containing Fidel characters, vocabulary,
+                    and phrases.</li>
+                <li>Initialize variables for tracking the current question,
+                    score, and selected character.</li>
+                <li>Display the initial content on the page.</li>
+            </ol>
+
+            <h4>2. Interactive Fidel Chart</h4>
+            <ol>
+                <li>Retrieve the array containing Fidel characters and their
+                    associated information.</li>
+                <li>Loop through the array using forEach().</li>
+                <li>Create an HTML element for each Fidel character.</li>
+                <li>Add each character to the Fidel chart.</li>
+                <li>Listen for click events on the characters.</li>
+                <li>When a character is clicked:
+                    <ul>
+                        <li>Retrieve the selected character's information.</li>
+                        <li>Update the character display.</li>
+                        <li>Display its pronunciation and an example word.</li>
+                    </ul>
+                </li>
+            </ol>
+
+            <h4>3. Vocabulary Flashcards</h4>
+            <ol>
+                <li>Retrieve the vocabulary array.</li>
+                <li>Display the first vocabulary word.</li>
+                <li>Show the Amharic spelling and pronunciation.</li>
+                <li>Listen for clicks on the reveal button.</li>
+                <li>If the reveal button is clicked:
+                    <ul>
+                        <li>Display the English translation.</li>
+                    </ul>
+                </li>
+                <li>If the next button is clicked:
+                    <ul>
+                        <li>Move to the next vocabulary word.</li>
+                        <li>Hide the previous translation.</li>
+                        <li>Display the new vocabulary word.</li>
+                    </ul>
+                </li>
+                <li>If the end of the vocabulary array is reached:
+                    <ul>
+                        <li>Display a completion message or return to the
+                            beginning.</li>
+                    </ul>
+                </li>
+            </ol>
+
+            <h4>4. Vocabulary Search and Filtering</h4>
+            <ol>
+                <li>Select the search input and vocabulary display elements.</li>
+                <li>Listen for input events on the search field.</li>
+                <li>Retrieve the text entered by the user.</li>
+                <li>Use filter() to find vocabulary matching the search text.</li>
+                <li>If matching vocabulary is found:
+                    <ul>
+                        <li>Display the matching vocabulary words.</li>
+                    </ul>
+                </li>
+                <li>Otherwise:
+                    <ul>
+                        <li>Display a message indicating that no results were found.</li>
+                    </ul>
+                </li>
+            </ol>
+
+            <h4>5. Interactive Quiz</h4>
+            <ol>
+                <li>Randomize quiz settings for initial quiz, otherwise
+                    get the quiz info from the settings.</li>
+                <li>Retrieve the vocab/phrases for the selected quiz </li>
+                <li>Initialize the score to zero.</li>
+                <li>Set the current question number to zero.</li>
+                <li>Display the current question and its possible answers, 
+                    if multiple choice (answers are chosen from other vocab).</li>
+                <li>Listen for the user to select an answer or submit 
+                    their free response answer.</li>
+                <li>Compare the selected answer with the correct answer.</li>
+                <li>If the answer is correct:
+                    <ul>
+                        <li>Increase the score by one.</li>
+                        <li>Display positive feedback.</li>
+                    </ul>
+                </li>
+                <li>Otherwise:
+                    <ul>
+                        <li>Display incorrect feedback.</li>
+                        <li>Show the correct answer.</li>
+                    </ul>
+                </li>
+                <li>Move to the next question.</li>
+                <li>If more questions remain, display the next question.</li>
+                <li>Otherwise:
+                    <ul>
+                        <li>Display the final score.</li>
+                        <li>Display a completion message.</li>
+                        <li>Provide an option to restart the quiz.</li>
+                    </ul>
+                </li>
+            </ol>
+
+            <h4>6. Restart Quiz</h4>
+            <ol>
+                <li>Listen for a click on the restart button.</li>
+                <li>Reset the score to zero.</li>
+                <li>Reset the question number to zero.</li>
+                <li>Clear the previous answer and feedback.</li>
+                <li>Display the first question again.</li>
+            </ol>
+
+			<h3>Wireframes</h3>
+			<div id="wireframes">
+                <img src="images/home-mobile-wireframe.jpg" alt="Home Mobile Wireframe">
+                <img src="images/home-desktop-wireframe.jpg" alt="Home Desktop Wireframe">
+                <img src="images/learn-mobile-wireframe.jpg" alt="Learn Mobile Wireframe">
+                <img src="images/learn-desktop-wireframe.jpg" alt="Learn Desktop Wireframe">
+                <img src="images/practice-wireframe.jpg" alt="Practice Wireframe">
+            </div>
+		</main>
+	</body>
+</html>
