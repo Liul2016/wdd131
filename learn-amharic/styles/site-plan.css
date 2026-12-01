@@ -58,6 +58,14 @@ h4 {
   font-family: var(--heading-font);
   color: var(--accent1-color);
 }
+#heading-font {
+  font-family: var(--heading-font);
+}
+.colored {
+  background-color: var(--paragraph-background-color);
+  color: var(--paragraph-color-on-color);
+  padding: 1em;
+}
 hr {
   height: 3px;
   margin: 35px 0;
@@ -184,11 +192,14 @@ nav a:hover {
   border-right: 1px solid;
 }
 
-#wireframes {
+#wireframes, #images {
     display: flex;
     overflow: scroll;
 }
-#wireframes img {
+#wireframes img, #images img {
     height: 500px;
     padding: 5px;
+}
+#logo {
+  height: 200px;
 }
