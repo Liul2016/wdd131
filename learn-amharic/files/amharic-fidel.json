@@ -1,0 +1,3910 @@
+{
+  "orderDefinitions": [
+    {
+      "order": 1,
+      "name": "ə"
+    },
+    {
+      "order": 2,
+      "name": "u"
+    },
+    {
+      "order": 3,
+      "name": "i"
+    },
+    {
+      "order": 4,
+      "name": "a"
+    },
+    {
+      "order": 5,
+      "name": "é"
+    },
+    {
+      "order": 6,
+      "name": "ɨ"
+    },
+    {
+      "order": 7,
+      "name": "o"
+    }
+  ],
+  "families": [
+    {
+      "base": "ሀ",
+      "sound": "h",
+      "orders": [
+        {
+          "fidel": "ሀ",
+          "order": 1,
+          "sound": "ha",
+          "soundExample": {
+            "word": "harbor",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ሀገር",
+            "translation": "country",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሁ",
+          "order": 2,
+          "sound": "hu",
+          "soundExample": {
+            "word": "who",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ሁለት",
+            "translation": "two",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሂ",
+          "order": 3,
+          "sound": "hi",
+          "soundExample": {
+            "word": "he",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ሂድ",
+            "translation": "go (masculine command)",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሃ",
+          "order": 4,
+          "sound": "ha",
+          "soundExample": {
+            "word": "harbor",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ሃይማኖት",
+            "translation": "religion",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሄ",
+          "order": 5,
+          "sound": "hé",
+          "soundExample": {
+            "word": "hay",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ሄደ",
+            "translation": "he went",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ህ",
+          "order": 6,
+          "sound": "h",
+          "soundExample": {
+            "word": "ahead",
+            "underlineStart": 1,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ህልም",
+            "translation": "dream",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "h"
+          ]
+        },
+        {
+          "fidel": "ሆ",
+          "order": 7,
+          "sound": "ho",
+          "soundExample": {
+            "word": "hope",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ሆድ",
+            "translation": "stomach",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ለ",
+      "sound": "l",
+      "orders": [
+        {
+          "fidel": "ለ",
+          "order": 1,
+          "sound": "le",
+          "soundExample": {
+            "word": "let",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ለኔ",
+            "translation": "for me",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሉ",
+          "order": 2,
+          "sound": "lu",
+          "soundExample": {
+            "word": "Luke",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ሉል",
+            "translation": "sphere",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሊ",
+          "order": 3,
+          "sound": "li",
+          "soundExample": {
+            "word": "leaf",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ሊጥ",
+            "translation": "dough",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ላ",
+          "order": 4,
+          "sound": "la",
+          "soundExample": {
+            "word": "lava",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ላም",
+            "translation": "cow",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሌ",
+          "order": 5,
+          "sound": "lé",
+          "soundExample": {
+            "word": "lay",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ሌሊት",
+            "translation": "night",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ል",
+          "order": 6,
+          "sound": "l",
+          "soundExample": {
+            "word": "feel",
+            "underlineStart": 3,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ልብ",
+            "translation": "heart",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "l"
+          ]
+        },
+        {
+          "fidel": "ሎ",
+          "order": 7,
+          "sound": "lo",
+          "soundExample": {
+            "word": "low",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ሎሚ",
+            "translation": "lemon",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ሐ",
+      "sound": "h",
+      "orders": [
+        {
+          "fidel": "ሐ",
+          "order": 1,
+          "sound": "ha",
+          "soundExample": {
+            "word": "harbor",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ሐኪም",
+            "translation": "doctor",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሑ",
+          "order": 2,
+          "sound": "hu",
+          "soundExample": {
+            "word": "who",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "እሑድ",
+            "translation": "Sunday",
+            "fidelIndex": 1
+          }
+        },
+        {
+          "fidel": "ሒ",
+          "order": 3,
+          "sound": "hi",
+          "soundExample": {
+            "word": "he",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ሒሳብ",
+            "translation": "arithmetic",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሓ",
+          "order": 4,
+          "sound": "ha",
+          "soundExample": {
+            "word": "harbor",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ሓሳብ",
+            "translation": "idea",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሔ",
+          "order": 5,
+          "sound": "hé",
+          "soundExample": {
+            "word": "hay",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ሔዋን",
+            "translation": "Eve",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሕ",
+          "order": 6,
+          "sound": "h",
+          "soundExample": {
+            "word": "ahead",
+            "underlineStart": 1,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ሕፃን",
+            "translation": "infant",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "h"
+          ]
+        },
+        {
+          "fidel": "ሖ",
+          "order": 7,
+          "sound": "ho",
+          "soundExample": {
+            "word": "hope",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ሖረ",
+            "translation": "he went",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "መ",
+      "sound": "m",
+      "orders": [
+        {
+          "fidel": "መ",
+          "order": 1,
+          "sound": "me",
+          "soundExample": {
+            "word": "mud",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "መኪና",
+            "translation": "car",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሙ",
+          "order": 2,
+          "sound": "mu",
+          "soundExample": {
+            "word": "moon",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ሙዝ",
+            "translation": "banana",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሚ",
+          "order": 3,
+          "sound": "mi",
+          "soundExample": {
+            "word": "meat",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ሚስት",
+            "translation": "wife",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ማ",
+          "order": 4,
+          "sound": "ma",
+          "soundExample": {
+            "word": "mama",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ማር",
+            "translation": "honey",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሜ",
+          "order": 5,
+          "sound": "mé",
+          "soundExample": {
+            "word": "May",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ሜዳ",
+            "translation": "field",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ም",
+          "order": 6,
+          "sound": "m",
+          "soundExample": {
+            "word": "seem",
+            "underlineStart": 3,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ምግብ",
+            "translation": "food",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "m"
+          ]
+        },
+        {
+          "fidel": "ሞ",
+          "order": 7,
+          "sound": "mo",
+          "soundExample": {
+            "word": "moment",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ሞተ",
+            "translation": "he died",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ሠ",
+      "sound": "s",
+      "orders": [
+        {
+          "fidel": "ሠ",
+          "order": 1,
+          "sound": "se",
+          "soundExample": {
+            "word": "sun",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ሠራ",
+            "translation": "he worked",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሡ",
+          "order": 2,
+          "sound": "su",
+          "soundExample": {
+            "word": "soup",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ሡቅ",
+            "translation": "shop",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሢ",
+          "order": 3,
+          "sound": "si",
+          "soundExample": {
+            "word": "seat",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ሢሶ",
+            "translation": "one third",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሣ",
+          "order": 4,
+          "sound": "sa",
+          "soundExample": {
+            "word": "samba",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ሣር",
+            "translation": "grass",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሤ",
+          "order": 5,
+          "sound": "sé",
+          "soundExample": {
+            "word": "say",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ሤንጢ",
+            "translation": "pocket knife",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሥ",
+          "order": 6,
+          "sound": "s",
+          "soundExample": {
+            "word": "hiss",
+            "underlineStart": 2,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ሥራ",
+            "translation": "work",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "s"
+          ]
+        },
+        {
+          "fidel": "ሦ",
+          "order": 7,
+          "sound": "so",
+          "soundExample": {
+            "word": "soap",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ሦስት",
+            "translation": "three",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ረ",
+      "sound": "r",
+      "orders": [
+        {
+          "fidel": "ረ",
+          "order": 1,
+          "sound": "re",
+          "soundExample": {
+            "word": "run",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ረጅም",
+            "translation": "long",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሩ",
+          "order": 2,
+          "sound": "ru",
+          "soundExample": {
+            "word": "room",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ሩጫ",
+            "translation": "running",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሪ",
+          "order": 3,
+          "sound": "ri",
+          "soundExample": {
+            "word": "reed",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ሪፖርት",
+            "translation": "report",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ራ",
+          "order": 4,
+          "sound": "ra",
+          "soundExample": {
+            "word": "ramen",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ራስ",
+            "translation": "head",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሬ",
+          "order": 5,
+          "sound": "ré",
+          "soundExample": {
+            "word": "ray",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ሬዲዮ",
+            "translation": "radio",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ር",
+          "order": 6,
+          "sound": "r",
+          "soundExample": {
+            "word": "red",
+            "underlineStart": 0,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ርግብ",
+            "translation": "pigeon",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "ɾ"
+          ]
+        },
+        {
+          "fidel": "ሮ",
+          "order": 7,
+          "sound": "ro",
+          "soundExample": {
+            "word": "rope",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ሮብ",
+            "translation": "Wednesday",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ሰ",
+      "sound": "s",
+      "orders": [
+        {
+          "fidel": "ሰ",
+          "order": 1,
+          "sound": "se",
+          "soundExample": {
+            "word": "sun",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ሰላም",
+            "translation": "peace",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሱ",
+          "order": 2,
+          "sound": "su",
+          "soundExample": {
+            "word": "soup",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ሱሪ",
+            "translation": "trousers",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሲ",
+          "order": 3,
+          "sound": "si",
+          "soundExample": {
+            "word": "seat",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ሲኒ",
+            "translation": "cup",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሳ",
+          "order": 4,
+          "sound": "sa",
+          "soundExample": {
+            "word": "samba",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ሳህን",
+            "translation": "plate",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሴ",
+          "order": 5,
+          "sound": "sé",
+          "soundExample": {
+            "word": "say",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ሴት",
+            "translation": "woman",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ስ",
+          "order": 6,
+          "sound": "s",
+          "soundExample": {
+            "word": "hiss",
+            "underlineStart": 2,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ስም",
+            "translation": "name",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "s"
+          ]
+        },
+        {
+          "fidel": "ሶ",
+          "order": 7,
+          "sound": "so",
+          "soundExample": {
+            "word": "soap",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ሶፋ",
+            "translation": "sofa",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ሸ",
+      "sound": "sh",
+      "orders": [
+        {
+          "fidel": "ሸ",
+          "order": 1,
+          "sound": "she",
+          "soundExample": {
+            "word": "shut",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ሸማኔ",
+            "translation": "weaver",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሹ",
+          "order": 2,
+          "sound": "shu",
+          "soundExample": {
+            "word": "shoe",
+            "underlineStart": 0,
+            "underlineLength": 4
+          },
+          "wordExample": {
+            "word": "ሹካ",
+            "translation": "fork",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሺ",
+          "order": 3,
+          "sound": "shi",
+          "soundExample": {
+            "word": "she",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ሺህ",
+            "translation": "thousand",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሻ",
+          "order": 4,
+          "sound": "sha",
+          "soundExample": {
+            "word": "shark",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ሻይ",
+            "translation": "tea",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሼ",
+          "order": 5,
+          "sound": "shé",
+          "soundExample": {
+            "word": "shay",
+            "underlineStart": 0,
+            "underlineLength": 4
+          },
+          "wordExample": {
+            "word": "ሼክ",
+            "translation": "sheikh",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ሽ",
+          "order": 6,
+          "sound": "sh",
+          "soundExample": {
+            "word": "fish",
+            "underlineStart": 2,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ሽንኩርት",
+            "translation": "onion",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "ʃ"
+          ]
+        },
+        {
+          "fidel": "ሾ",
+          "order": 7,
+          "sound": "sho",
+          "soundExample": {
+            "word": "show",
+            "underlineStart": 0,
+            "underlineLength": 4
+          },
+          "wordExample": {
+            "word": "ሾርባ",
+            "translation": "soup",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ቀ",
+      "sound": "q",
+      "orders": [
+        {
+          "fidel": "ቀ",
+          "order": 1,
+          "sound": "qe",
+          "soundExample": {
+            "word": "cut",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ቀን",
+            "translation": "day",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ቁ",
+          "order": 2,
+          "sound": "qu",
+          "soundExample": {
+            "word": "cool",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ቁልፍ",
+            "translation": "key",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ቂ",
+          "order": 3,
+          "sound": "qi",
+          "soundExample": {
+            "word": "keep",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ቂጣ",
+            "translation": "flatbread",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ቃ",
+          "order": 4,
+          "sound": "qa",
+          "soundExample": {
+            "word": "car",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ቃል",
+            "translation": "word",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ቄ",
+          "order": 5,
+          "sound": "qé",
+          "soundExample": {
+            "word": "Kay",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ቄስ",
+            "translation": "priest",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ቅ",
+          "order": 6,
+          "sound": "q",
+          "soundExample": {
+            "word": "book",
+            "underlineStart": 3,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ቅጠል",
+            "translation": "leaf",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "kʼ"
+          ]
+        },
+        {
+          "fidel": "ቆ",
+          "order": 7,
+          "sound": "qo",
+          "soundExample": {
+            "word": "coat",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ቆዳ",
+            "translation": "skin",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "በ",
+      "sound": "b",
+      "orders": [
+        {
+          "fidel": "በ",
+          "order": 1,
+          "sound": "be",
+          "soundExample": {
+            "word": "but",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "በር",
+            "translation": "door",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ቡ",
+          "order": 2,
+          "sound": "bu",
+          "soundExample": {
+            "word": "boot",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ቡና",
+            "translation": "coffee",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ቢ",
+          "order": 3,
+          "sound": "bi",
+          "soundExample": {
+            "word": "bean",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ቢሮ",
+            "translation": "office",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ባ",
+          "order": 4,
+          "sound": "ba",
+          "soundExample": {
+            "word": "balm",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ባሕር",
+            "translation": "sea",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ቤ",
+          "order": 5,
+          "sound": "bé",
+          "soundExample": {
+            "word": "bay",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ቤት",
+            "translation": "house",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ብ",
+          "order": 6,
+          "sound": "b",
+          "soundExample": {
+            "word": "cab",
+            "underlineStart": 2,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ብር",
+            "translation": "silver; birr",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "b"
+          ]
+        },
+        {
+          "fidel": "ቦ",
+          "order": 7,
+          "sound": "bo",
+          "soundExample": {
+            "word": "boat",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ቦታ",
+            "translation": "place",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ቨ",
+      "sound": "v",
+      "orders": [
+        {
+          "fidel": "ቨ",
+          "order": 1,
+          "sound": "ve",
+          "soundExample": {
+            "word": "vet",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ቨርቹዋል",
+            "translation": "virtual",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ቩ",
+          "order": 2,
+          "sound": "vu",
+          "soundExample": {
+            "word": "voodoo",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ቩዱ",
+            "translation": "voodoo",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ቪ",
+          "order": 3,
+          "sound": "vi",
+          "soundExample": {
+            "word": "veer",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ቪዲዮ",
+            "translation": "video",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ቫ",
+          "order": 4,
+          "sound": "va",
+          "soundExample": {
+            "word": "vodka",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ቫይረስ",
+            "translation": "virus",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ቬ",
+          "order": 5,
+          "sound": "vé",
+          "soundExample": {
+            "word": "veil",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ቬንዲንግ",
+            "translation": "vending",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ቭ",
+          "order": 6,
+          "sound": "v",
+          "soundExample": {
+            "word": "love",
+            "underlineStart": 2,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ላይቭ",
+            "translation": "live (broadcast)",
+            "fidelIndex": 2
+          },
+          "ipaAlternatives": [
+            "v"
+          ]
+        },
+        {
+          "fidel": "ቮ",
+          "order": 7,
+          "sound": "vo",
+          "soundExample": {
+            "word": "vote",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ቮልቴጅ",
+            "translation": "voltage",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ተ",
+      "sound": "t",
+      "orders": [
+        {
+          "fidel": "ተ",
+          "order": 1,
+          "sound": "te",
+          "soundExample": {
+            "word": "tub",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ተማሪ",
+            "translation": "student",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ቱ",
+          "order": 2,
+          "sound": "tu",
+          "soundExample": {
+            "word": "tool",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ቱቦ",
+            "translation": "pipe",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ቲ",
+          "order": 3,
+          "sound": "ti",
+          "soundExample": {
+            "word": "tea",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ቲማቲም",
+            "translation": "tomato",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ታ",
+          "order": 4,
+          "sound": "ta",
+          "soundExample": {
+            "word": "taco",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ታሪክ",
+            "translation": "history",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ቴ",
+          "order": 5,
+          "sound": "té",
+          "soundExample": {
+            "word": "Taylor",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ቴሌቪዥን",
+            "translation": "television",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ት",
+          "order": 6,
+          "sound": "t",
+          "soundExample": {
+            "word": "cat",
+            "underlineStart": 2,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ትምህርት",
+            "translation": "education",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "t"
+          ]
+        },
+        {
+          "fidel": "ቶ",
+          "order": 7,
+          "sound": "to",
+          "soundExample": {
+            "word": "toast",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ቶሎ",
+            "translation": "quickly",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ቸ",
+      "sound": "ch",
+      "orders": [
+        {
+          "fidel": "ቸ",
+          "order": 1,
+          "sound": "che",
+          "soundExample": {
+            "word": "chuck",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ቸር",
+            "translation": "kind",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ቹ",
+          "order": 2,
+          "sound": "chu",
+          "soundExample": {
+            "word": "choose",
+            "underlineStart": 0,
+            "underlineLength": 4
+          },
+          "wordExample": {
+            "word": "ልጆቹ",
+            "translation": "his children",
+            "fidelIndex": 2
+          }
+        },
+        {
+          "fidel": "ቺ",
+          "order": 3,
+          "sound": "chi",
+          "soundExample": {
+            "word": "cheese",
+            "underlineStart": 0,
+            "underlineLength": 4
+          },
+          "wordExample": {
+            "word": "ቺሊ",
+            "translation": "Chile",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ቻ",
+          "order": 4,
+          "sound": "cha",
+          "soundExample": {
+            "word": "charge",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ቻይና",
+            "translation": "China",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ቼ",
+          "order": 5,
+          "sound": "ché",
+          "soundExample": {
+            "word": "chain",
+            "underlineStart": 0,
+            "underlineLength": 4
+          },
+          "wordExample": {
+            "word": "ቼክ",
+            "translation": "cheque",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ች",
+          "order": 6,
+          "sound": "ch",
+          "soundExample": {
+            "word": "much",
+            "underlineStart": 2,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ችግር",
+            "translation": "problem",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "tʃ"
+          ]
+        },
+        {
+          "fidel": "ቾ",
+          "order": 7,
+          "sound": "cho",
+          "soundExample": {
+            "word": "choke",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ቾኮሌት",
+            "translation": "chocolate",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ኀ",
+      "sound": "h",
+      "orders": [
+        {
+          "fidel": "ኀ",
+          "order": 1,
+          "sound": "ha",
+          "soundExample": {
+            "word": "harbor",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ኀበ",
+            "translation": "toward",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ኁ",
+          "order": 2,
+          "sound": "hu",
+          "soundExample": {
+            "word": "who",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ኁልቁ",
+            "translation": "number",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ኂ",
+          "order": 3,
+          "sound": "hi",
+          "soundExample": {
+            "word": "he",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ኂረት",
+            "translation": "kindness",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ኃ",
+          "order": 4,
+          "sound": "ha",
+          "soundExample": {
+            "word": "harbor",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ኃይል",
+            "translation": "power",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ኄ",
+          "order": 5,
+          "sound": "hé",
+          "soundExample": {
+            "word": "hay",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ኄላ",
+            "translation": "bunch of grapes",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ኅ",
+          "order": 6,
+          "sound": "h",
+          "soundExample": {
+            "word": "ahead",
+            "underlineStart": 1,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ኅብስት",
+            "translation": "bread",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "h"
+          ]
+        },
+        {
+          "fidel": "ኆ",
+          "order": 7,
+          "sound": "ho",
+          "soundExample": {
+            "word": "hope",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ኆኅ",
+            "translation": "gate",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ነ",
+      "sound": "n",
+      "orders": [
+        {
+          "fidel": "ነ",
+          "order": 1,
+          "sound": "ne",
+          "soundExample": {
+            "word": "nut",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ነገር",
+            "translation": "thing",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ኑ",
+          "order": 2,
+          "sound": "nu",
+          "soundExample": {
+            "word": "noon",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ኑ",
+            "translation": "come (plural command)",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ኒ",
+          "order": 3,
+          "sound": "ni",
+          "soundExample": {
+            "word": "need",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ኒሻን",
+            "translation": "medal",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ና",
+          "order": 4,
+          "sound": "na",
+          "soundExample": {
+            "word": "nacho",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ና",
+            "translation": "come (masculine singular command)",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ኔ",
+          "order": 5,
+          "sound": "né",
+          "soundExample": {
+            "word": "neighbor",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ኔፓል",
+            "translation": "Nepal",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ን",
+          "order": 6,
+          "sound": "n",
+          "soundExample": {
+            "word": "sun",
+            "underlineStart": 2,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ንጉሥ",
+            "translation": "king",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "n"
+          ]
+        },
+        {
+          "fidel": "ኖ",
+          "order": 7,
+          "sound": "no",
+          "soundExample": {
+            "word": "note",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ኖረ",
+            "translation": "he lived",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ኘ",
+      "sound": "ny",
+      "orders": [
+        {
+          "fidel": "ኘ",
+          "order": 1,
+          "sound": "nye",
+          "soundExample": {
+            "word": "onion",
+            "underlineStart": 1,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "አገኘ",
+            "translation": "he found",
+            "fidelIndex": 2
+          }
+        },
+        {
+          "fidel": "ኙ",
+          "order": 2,
+          "sound": "nyu",
+          "soundExample": {
+            "word": "new",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "አገኙ",
+            "translation": "they found",
+            "fidelIndex": 2
+          }
+        },
+        {
+          "fidel": "ኚ",
+          "order": 3,
+          "sound": "nyi",
+          "soundExample": {
+            "word": "canyon",
+            "underlineStart": 2,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ጎብኚ",
+            "translation": "visitor",
+            "fidelIndex": 2
+          }
+        },
+        {
+          "fidel": "ኛ",
+          "order": 4,
+          "sound": "nya",
+          "soundExample": {
+            "word": "canyon",
+            "underlineStart": 2,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "እኛ",
+            "translation": "we",
+            "fidelIndex": 1
+          }
+        },
+        {
+          "fidel": "ኜ",
+          "order": 5,
+          "sound": "nyé",
+          "soundExample": {
+            "word": "canyon",
+            "underlineStart": 2,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ቀኜ",
+            "translation": "my right-hand side",
+            "fidelIndex": 1
+          }
+        },
+        {
+          "fidel": "ኝ",
+          "order": 6,
+          "sound": "ny",
+          "soundExample": {
+            "word": "canyon",
+            "underlineStart": 2,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "አስገኝ",
+            "translation": "bring about (command)",
+            "fidelIndex": 3
+          },
+          "ipaAlternatives": [
+            "ɲ"
+          ]
+        },
+        {
+          "fidel": "ኞ",
+          "order": 7,
+          "sound": "nyo",
+          "soundExample": {
+            "word": "canyon",
+            "underlineStart": 2,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ቀኞች",
+            "translation": "right-hand sides",
+            "fidelIndex": 1
+          }
+        }
+      ]
+    },
+    {
+      "base": "አ",
+      "sound": "ʾ",
+      "orders": [
+        {
+          "fidel": "አ",
+          "order": 1,
+          "sound": "a",
+          "soundExample": {
+            "word": "arm",
+            "underlineStart": 0,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "አበባ",
+            "translation": "flower",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ኡ",
+          "order": 2,
+          "sound": "u",
+          "soundExample": {
+            "word": "ooze",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ኡጋንዳ",
+            "translation": "Uganda",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ኢ",
+          "order": 3,
+          "sound": "i",
+          "soundExample": {
+            "word": "eat",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ኢትዮጵያ",
+            "translation": "Ethiopia",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ኣ",
+          "order": 4,
+          "sound": "a",
+          "soundExample": {
+            "word": "arm",
+            "underlineStart": 0,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ኣልኮል",
+            "translation": "alcohol",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ኤ",
+          "order": 5,
+          "sound": "é",
+          "soundExample": {
+            "word": "ate",
+            "underlineStart": 0,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ኤሊ",
+            "translation": "tortoise",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "እ",
+          "order": 6,
+          "sound": "ʾ",
+          "soundExample": {
+            "word": "it",
+            "underlineStart": 0,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "እንጀራ",
+            "translation": "injera",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "ʔ"
+          ]
+        },
+        {
+          "fidel": "ኦ",
+          "order": 7,
+          "sound": "o",
+          "soundExample": {
+            "word": "oat",
+            "underlineStart": 0,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ኦሮሞ",
+            "translation": "Oromo",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ከ",
+      "sound": "k",
+      "orders": [
+        {
+          "fidel": "ከ",
+          "order": 1,
+          "sound": "ke",
+          "soundExample": {
+            "word": "cut",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ከተማ",
+            "translation": "city",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ኩ",
+          "order": 2,
+          "sound": "ku",
+          "soundExample": {
+            "word": "cool",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ኩሬ",
+            "translation": "pond",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ኪ",
+          "order": 3,
+          "sound": "ki",
+          "soundExample": {
+            "word": "keep",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ኪስ",
+            "translation": "pocket",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ካ",
+          "order": 4,
+          "sound": "ka",
+          "soundExample": {
+            "word": "car",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ካርታ",
+            "translation": "map",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ኬ",
+          "order": 5,
+          "sound": "ké",
+          "soundExample": {
+            "word": "Kay",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ኬክ",
+            "translation": "cake",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ክ",
+          "order": 6,
+          "sound": "k",
+          "soundExample": {
+            "word": "book",
+            "underlineStart": 3,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ክፍል",
+            "translation": "room",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "k"
+          ]
+        },
+        {
+          "fidel": "ኮ",
+          "order": 7,
+          "sound": "ko",
+          "soundExample": {
+            "word": "coat",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ኮከብ",
+            "translation": "star",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ኸ",
+      "sound": "h",
+      "orders": [
+        {
+          "fidel": "ኸ",
+          "order": 1,
+          "sound": "ha",
+          "soundExample": {
+            "word": "harbor",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ጩኸት",
+            "translation": "shouting",
+            "fidelIndex": 1
+          }
+        },
+        {
+          "fidel": "ኹ",
+          "order": 2,
+          "sound": "hu",
+          "soundExample": {
+            "word": "who",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ኹሉ",
+            "translation": "all",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ኺ",
+          "order": 3,
+          "sound": "hi",
+          "soundExample": {
+            "word": "he",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ኺድ",
+            "translation": "go (masculine command)",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ኻ",
+          "order": 4,
+          "sound": "ha",
+          "soundExample": {
+            "word": "harbor",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ኻሊድ",
+            "translation": "Khalid",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ኼ",
+          "order": 5,
+          "sound": "hé",
+          "soundExample": {
+            "word": "hay",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ኼደ",
+            "translation": "he went",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ኽ",
+          "order": 6,
+          "sound": "h",
+          "soundExample": {
+            "word": "ahead",
+            "underlineStart": 1,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ሸይኽ",
+            "translation": "sheikh",
+            "fidelIndex": 2
+          },
+          "ipaAlternatives": [
+            "h"
+          ]
+        },
+        {
+          "fidel": "ኾ",
+          "order": 7,
+          "sound": "ho",
+          "soundExample": {
+            "word": "hope",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ኾነ",
+            "translation": "he became",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ወ",
+      "sound": "w",
+      "orders": [
+        {
+          "fidel": "ወ",
+          "order": 1,
+          "sound": "we",
+          "soundExample": {
+            "word": "wet",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ወተት",
+            "translation": "milk",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዉ",
+          "order": 2,
+          "sound": "wu",
+          "soundExample": {
+            "word": "woo",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ዉቅያኖስ",
+            "translation": "ocean",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዊ",
+          "order": 3,
+          "sound": "wi",
+          "soundExample": {
+            "word": "week",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ዊኪፔዲያ",
+            "translation": "Wikipedia",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዋ",
+          "order": 4,
+          "sound": "wa",
+          "soundExample": {
+            "word": "wand",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ዋጋ",
+            "translation": "price",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዌ",
+          "order": 5,
+          "sound": "wé",
+          "soundExample": {
+            "word": "way",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ዌልስ",
+            "translation": "Wales",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ው",
+          "order": 6,
+          "sound": "w",
+          "soundExample": {
+            "word": "wet",
+            "underlineStart": 0,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ውሃ",
+            "translation": "water",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "w"
+          ]
+        },
+        {
+          "fidel": "ዎ",
+          "order": 7,
+          "sound": "wo",
+          "soundExample": {
+            "word": "woke",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "እርስዎ",
+            "translation": "you (polite)",
+            "fidelIndex": 3
+          }
+        }
+      ]
+    },
+    {
+      "base": "ዐ",
+      "sound": "ʾ",
+      "orders": [
+        {
+          "fidel": "ዐ",
+          "order": 1,
+          "sound": "a",
+          "soundExample": {
+            "word": "arm",
+            "underlineStart": 0,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ዐቢይ",
+            "translation": "great",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዑ",
+          "order": 2,
+          "sound": "u",
+          "soundExample": {
+            "word": "ooze",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ዑደት",
+            "translation": "cycle",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዒ",
+          "order": 3,
+          "sound": "i",
+          "soundExample": {
+            "word": "eat",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ዒሳ",
+            "translation": "Isa (Jesus)",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዓ",
+          "order": 4,
+          "sound": "a",
+          "soundExample": {
+            "word": "arm",
+            "underlineStart": 0,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ዓለም",
+            "translation": "world",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዔ",
+          "order": 5,
+          "sound": "é",
+          "soundExample": {
+            "word": "ate",
+            "underlineStart": 0,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ዔላ",
+            "translation": "water well",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዕ",
+          "order": 6,
+          "sound": "ʾ",
+          "soundExample": {
+            "word": "it",
+            "underlineStart": 0,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ዕድሜ",
+            "translation": "age",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "ʔ"
+          ]
+        },
+        {
+          "fidel": "ዖ",
+          "order": 7,
+          "sound": "o",
+          "soundExample": {
+            "word": "oat",
+            "underlineStart": 0,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ዖፍ",
+            "translation": "bird",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ዘ",
+      "sound": "z",
+      "orders": [
+        {
+          "fidel": "ዘ",
+          "order": 1,
+          "sound": "ze",
+          "soundExample": {
+            "word": "zest",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ዘፈን",
+            "translation": "song",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዙ",
+          "order": 2,
+          "sound": "zu",
+          "soundExample": {
+            "word": "zoo",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ዙሪያ",
+            "translation": "surroundings",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዚ",
+          "order": 3,
+          "sound": "zi",
+          "soundExample": {
+            "word": "zero",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ዚፕ",
+            "translation": "zipper",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዛ",
+          "order": 4,
+          "sound": "za",
+          "soundExample": {
+            "word": "czar",
+            "underlineStart": 1,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ዛሬ",
+            "translation": "today",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዜ",
+          "order": 5,
+          "sound": "zé",
+          "soundExample": {
+            "word": "zany",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ዜና",
+            "translation": "news",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዝ",
+          "order": 6,
+          "sound": "z",
+          "soundExample": {
+            "word": "buzz",
+            "underlineStart": 2,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ዝናብ",
+            "translation": "rain",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "z"
+          ]
+        },
+        {
+          "fidel": "ዞ",
+          "order": 7,
+          "sound": "zo",
+          "soundExample": {
+            "word": "zone",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ዞረ",
+            "translation": "he turned",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ዠ",
+      "sound": "zh",
+      "orders": [
+        {
+          "fidel": "ዠ",
+          "order": 1,
+          "sound": "zhe",
+          "soundExample": {
+            "word": "pleasure",
+            "underlineStart": 4,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ዠመረ",
+            "translation": "he began",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዡ",
+          "order": 2,
+          "sound": "zhu",
+          "soundExample": {
+            "word": "usual",
+            "underlineStart": 1,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ገዡ",
+            "translation": "the buyer",
+            "fidelIndex": 1
+          }
+        },
+        {
+          "fidel": "ዢ",
+          "order": 3,
+          "sound": "zhi",
+          "soundExample": {
+            "word": "regime",
+            "underlineStart": 2,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ገዢ",
+            "translation": "buyer",
+            "fidelIndex": 1
+          }
+        },
+        {
+          "fidel": "ዣ",
+          "order": 4,
+          "sound": "zha",
+          "soundExample": {
+            "word": "déjà vu",
+            "underlineStart": 2,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ዣን",
+            "translation": "Jean (given name)",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዤ",
+          "order": 5,
+          "sound": "zhé",
+          "soundExample": {
+            "word": "beige",
+            "underlineStart": 3,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ይዤ",
+            "translation": "holding (I)",
+            "fidelIndex": 1
+          }
+        },
+        {
+          "fidel": "ዥ",
+          "order": 6,
+          "sound": "zh",
+          "soundExample": {
+            "word": "measure",
+            "underlineStart": 3,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ዥረት",
+            "translation": "stream",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "ʒ"
+          ]
+        },
+        {
+          "fidel": "ዦ",
+          "order": 7,
+          "sound": "zho",
+          "soundExample": {
+            "word": "Georges",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ፔዦ",
+            "translation": "Peugeot",
+            "fidelIndex": 1
+          }
+        }
+      ]
+    },
+    {
+      "base": "የ",
+      "sound": "y",
+      "orders": [
+        {
+          "fidel": "የ",
+          "order": 1,
+          "sound": "ye",
+          "soundExample": {
+            "word": "yes",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "የኔ",
+            "translation": "mine",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዩ",
+          "order": 2,
+          "sound": "yu",
+          "soundExample": {
+            "word": "you",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ዩኒቨርሲቲ",
+            "translation": "university",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዪ",
+          "order": 3,
+          "sound": "yi",
+          "soundExample": {
+            "word": "yeast",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ዪን",
+            "translation": "Yin (Chinese philosophical concept)",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ያ",
+          "order": 4,
+          "sound": "ya",
+          "soundExample": {
+            "word": "yacht",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ያ",
+            "translation": "that",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዬ",
+          "order": 5,
+          "sound": "yé",
+          "soundExample": {
+            "word": "yay",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "አባዬ",
+            "translation": "my father",
+            "fidelIndex": 2
+          }
+        },
+        {
+          "fidel": "ይ",
+          "order": 6,
+          "sound": "y",
+          "soundExample": {
+            "word": "yes",
+            "underlineStart": 0,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ይቅርታ",
+            "translation": "sorry",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "j"
+          ]
+        },
+        {
+          "fidel": "ዮ",
+          "order": 7,
+          "sound": "yo",
+          "soundExample": {
+            "word": "yoga",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ዮሐንስ",
+            "translation": "John",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ደ",
+      "sound": "d",
+      "orders": [
+        {
+          "fidel": "ደ",
+          "order": 1,
+          "sound": "de",
+          "soundExample": {
+            "word": "duck",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ደብተር",
+            "translation": "notebook",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዱ",
+          "order": 2,
+          "sound": "du",
+          "soundExample": {
+            "word": "doom",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ዱቄት",
+            "translation": "flour",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዲ",
+          "order": 3,
+          "sound": "di",
+          "soundExample": {
+            "word": "deep",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ዲስክ",
+            "translation": "disk",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዳ",
+          "order": 4,
+          "sound": "da",
+          "soundExample": {
+            "word": "dark",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ዳቦ",
+            "translation": "bread",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ዴ",
+          "order": 5,
+          "sound": "dé",
+          "soundExample": {
+            "word": "day",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ዴንማርክ",
+            "translation": "Denmark",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ድ",
+          "order": 6,
+          "sound": "d",
+          "soundExample": {
+            "word": "bed",
+            "underlineStart": 2,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ድመት",
+            "translation": "cat",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "d"
+          ]
+        },
+        {
+          "fidel": "ዶ",
+          "order": 7,
+          "sound": "do",
+          "soundExample": {
+            "word": "doe",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ዶሮ",
+            "translation": "chicken",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ጀ",
+      "sound": "j",
+      "orders": [
+        {
+          "fidel": "ጀ",
+          "order": 1,
+          "sound": "je",
+          "soundExample": {
+            "word": "jump",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ጀልባ",
+            "translation": "boat",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጁ",
+          "order": 2,
+          "sound": "ju",
+          "soundExample": {
+            "word": "junior",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ጁላይ",
+            "translation": "July",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጂ",
+          "order": 3,
+          "sound": "ji",
+          "soundExample": {
+            "word": "jeep",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ጂኦግራፊ",
+            "translation": "geography",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጃ",
+          "order": 4,
+          "sound": "ja",
+          "soundExample": {
+            "word": "jar",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ጃንጥላ",
+            "translation": "umbrella",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጄ",
+          "order": 5,
+          "sound": "jé",
+          "soundExample": {
+            "word": "Jay",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ጄምስ",
+            "translation": "James",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጅ",
+          "order": 6,
+          "sound": "j",
+          "soundExample": {
+            "word": "judge",
+            "underlineStart": 2,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ጅብ",
+            "translation": "hyena",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "dʒ"
+          ]
+        },
+        {
+          "fidel": "ጆ",
+          "order": 7,
+          "sound": "jo",
+          "soundExample": {
+            "word": "joke",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ጆሮ",
+            "translation": "ear",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ገ",
+      "sound": "g",
+      "orders": [
+        {
+          "fidel": "ገ",
+          "order": 1,
+          "sound": "ge",
+          "soundExample": {
+            "word": "gum",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ገንዘብ",
+            "translation": "money",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጉ",
+          "order": 2,
+          "sound": "gu",
+          "soundExample": {
+            "word": "goose",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ጉልበት",
+            "translation": "knee; strength",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጊ",
+          "order": 3,
+          "sound": "gi",
+          "soundExample": {
+            "word": "geese",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ጊዜ",
+            "translation": "time",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጋ",
+          "order": 4,
+          "sound": "ga",
+          "soundExample": {
+            "word": "garden",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ጋብቻ",
+            "translation": "marriage",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጌ",
+          "order": 5,
+          "sound": "gé",
+          "soundExample": {
+            "word": "gay",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ጌታ",
+            "translation": "lord",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ግ",
+          "order": 6,
+          "sound": "g",
+          "soundExample": {
+            "word": "bag",
+            "underlineStart": 2,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ግመል",
+            "translation": "camel",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "ɡ"
+          ]
+        },
+        {
+          "fidel": "ጎ",
+          "order": 7,
+          "sound": "go",
+          "soundExample": {
+            "word": "goat",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ጎመን",
+            "translation": "collard greens",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ጠ",
+      "sound": "t'",
+      "orders": [
+        {
+          "fidel": "ጠ",
+          "order": 1,
+          "sound": "t'e",
+          "soundExample": {
+            "word": "tub",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ጠብ",
+            "translation": "quarrel",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጡ",
+          "order": 2,
+          "sound": "t'u",
+          "soundExample": {
+            "word": "tool",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ጡብ",
+            "translation": "brick",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጢ",
+          "order": 3,
+          "sound": "t'i",
+          "soundExample": {
+            "word": "tea",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ጢስ",
+            "translation": "smoke",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጣ",
+          "order": 4,
+          "sound": "t'a",
+          "soundExample": {
+            "word": "taco",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ጣት",
+            "translation": "finger",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጤ",
+          "order": 5,
+          "sound": "t'é",
+          "soundExample": {
+            "word": "Taylor",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ጤና",
+            "translation": "health",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጥ",
+          "order": 6,
+          "sound": "t'",
+          "soundExample": {
+            "word": "cat",
+            "underlineStart": 2,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ጥርስ",
+            "translation": "tooth",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "tʼ"
+          ]
+        },
+        {
+          "fidel": "ጦ",
+          "order": 7,
+          "sound": "t'o",
+          "soundExample": {
+            "word": "toast",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ጦር",
+            "translation": "army",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ጨ",
+      "sound": "ch'",
+      "orders": [
+        {
+          "fidel": "ጨ",
+          "order": 1,
+          "sound": "ch'e",
+          "soundExample": {
+            "word": "chuck",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ጨው",
+            "translation": "salt",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጩ",
+          "order": 2,
+          "sound": "ch'u",
+          "soundExample": {
+            "word": "choose",
+            "underlineStart": 0,
+            "underlineLength": 4
+          },
+          "wordExample": {
+            "word": "ጩኸት",
+            "translation": "shouting",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጪ",
+          "order": 3,
+          "sound": "ch'i",
+          "soundExample": {
+            "word": "cheese",
+            "underlineStart": 0,
+            "underlineLength": 4
+          },
+          "wordExample": {
+            "word": "አጫጪ",
+            "translation": "harvester",
+            "fidelIndex": 2
+          }
+        },
+        {
+          "fidel": "ጫ",
+          "order": 4,
+          "sound": "ch'a",
+          "soundExample": {
+            "word": "charge",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ጫማ",
+            "translation": "shoe",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጬ",
+          "order": 5,
+          "sound": "ch'é",
+          "soundExample": {
+            "word": "chain",
+            "underlineStart": 0,
+            "underlineLength": 4
+          },
+          "wordExample": {
+            "word": "ቂንጬ",
+            "translation": "cracked wheat dish",
+            "fidelIndex": 2
+          }
+        },
+        {
+          "fidel": "ጭ",
+          "order": 6,
+          "sound": "ch'",
+          "soundExample": {
+            "word": "much",
+            "underlineStart": 2,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ጭንቅላት",
+            "translation": "head",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "tʃʼ"
+          ]
+        },
+        {
+          "fidel": "ጮ",
+          "order": 7,
+          "sound": "ch'o",
+          "soundExample": {
+            "word": "choke",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ጮማ",
+            "translation": "fatty meat",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ጰ",
+      "sound": "p'",
+      "orders": [
+        {
+          "fidel": "ጰ",
+          "order": 1,
+          "sound": "p'e",
+          "soundExample": {
+            "word": "pup",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ተጰጰሰ",
+            "translation": "was consecrated a bishop",
+            "fidelIndex": 1
+          }
+        },
+        {
+          "fidel": "ጱ",
+          "order": 2,
+          "sound": "p'u",
+          "soundExample": {
+            "word": "pool",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ጵጱስ",
+            "translation": "consecrated bishop",
+            "fidelIndex": 1
+          }
+        },
+        {
+          "fidel": "ጲ",
+          "order": 3,
+          "sound": "p'i",
+          "soundExample": {
+            "word": "pea",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ጲላጦስ",
+            "translation": "Pilate",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጳ",
+          "order": 4,
+          "sound": "p'a",
+          "soundExample": {
+            "word": "palm",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ጳጳስ",
+            "translation": "bishop",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጴ",
+          "order": 5,
+          "sound": "p'é",
+          "soundExample": {
+            "word": "pay",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ጴጥሮስ",
+            "translation": "Peter",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጵ",
+          "order": 6,
+          "sound": "p'",
+          "soundExample": {
+            "word": "cup",
+            "underlineStart": 2,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ኢትዮጵያ",
+            "translation": "Ethiopia",
+            "fidelIndex": 3
+          },
+          "ipaAlternatives": [
+            "pʼ"
+          ]
+        },
+        {
+          "fidel": "ጶ",
+          "order": 7,
+          "sound": "p'o",
+          "soundExample": {
+            "word": "pole",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ጶሊስ",
+            "translation": "city (historical Greek loan)",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ጸ",
+      "sound": "ts'",
+      "orders": [
+        {
+          "fidel": "ጸ",
+          "order": 1,
+          "sound": "ts'e",
+          "soundExample": {
+            "word": "sun",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ጸሎት",
+            "translation": "prayer",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጹ",
+          "order": 2,
+          "sound": "ts'u",
+          "soundExample": {
+            "word": "soup",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ንጹሕ",
+            "translation": "clean",
+            "fidelIndex": 1
+          }
+        },
+        {
+          "fidel": "ጺ",
+          "order": 3,
+          "sound": "ts'i",
+          "soundExample": {
+            "word": "seat",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ጺም",
+            "translation": "beard",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጻ",
+          "order": 4,
+          "sound": "ts'a",
+          "soundExample": {
+            "word": "samba",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ጻፈ",
+            "translation": "he wrote",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ጼ",
+          "order": 5,
+          "sound": "ts'é",
+          "soundExample": {
+            "word": "say",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "አጼ",
+            "translation": "emperor",
+            "fidelIndex": 1
+          }
+        },
+        {
+          "fidel": "ጽ",
+          "order": 6,
+          "sound": "ts'",
+          "soundExample": {
+            "word": "hiss",
+            "underlineStart": 2,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ጽሑፍ",
+            "translation": "writing",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "sʼ"
+          ]
+        },
+        {
+          "fidel": "ጾ",
+          "order": 7,
+          "sound": "ts'o",
+          "soundExample": {
+            "word": "soap",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ጾም",
+            "translation": "fasting",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ፀ",
+      "sound": "ts'",
+      "orders": [
+        {
+          "fidel": "ፀ",
+          "order": 1,
+          "sound": "ts'e",
+          "soundExample": {
+            "word": "sun",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ፀሐይ",
+            "translation": "sun",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ፁ",
+          "order": 2,
+          "sound": "ts'u",
+          "soundExample": {
+            "word": "soup",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ንፁህ",
+            "translation": "clean",
+            "fidelIndex": 1
+          }
+        },
+        {
+          "fidel": "ፂ",
+          "order": 3,
+          "sound": "ts'i",
+          "soundExample": {
+            "word": "seat",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ፂም",
+            "translation": "beard",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ፃ",
+          "order": 4,
+          "sound": "ts'a",
+          "soundExample": {
+            "word": "samba",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ሕፃን",
+            "translation": "baby",
+            "fidelIndex": 1
+          }
+        },
+        {
+          "fidel": "ፄ",
+          "order": 5,
+          "sound": "ts'é",
+          "soundExample": {
+            "word": "say",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "አፄ",
+            "translation": "emperor",
+            "fidelIndex": 1
+          }
+        },
+        {
+          "fidel": "ፅ",
+          "order": 6,
+          "sound": "ts'",
+          "soundExample": {
+            "word": "hiss",
+            "underlineStart": 2,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "መፅሐፍ",
+            "translation": "book",
+            "fidelIndex": 1
+          },
+          "ipaAlternatives": [
+            "sʼ"
+          ]
+        },
+        {
+          "fidel": "ፆ",
+          "order": 7,
+          "sound": "ts'o",
+          "soundExample": {
+            "word": "soap",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ፆታ",
+            "translation": "sex; gender",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ፈ",
+      "sound": "f",
+      "orders": [
+        {
+          "fidel": "ፈ",
+          "order": 1,
+          "sound": "fe",
+          "soundExample": {
+            "word": "fun",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ፈረስ",
+            "translation": "horse",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ፉ",
+          "order": 2,
+          "sound": "fu",
+          "soundExample": {
+            "word": "food",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ፉጨት",
+            "translation": "whistle",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ፊ",
+          "order": 3,
+          "sound": "fi",
+          "soundExample": {
+            "word": "feet",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ፊት",
+            "translation": "face",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ፋ",
+          "order": 4,
+          "sound": "fa",
+          "soundExample": {
+            "word": "far",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ፋኖስ",
+            "translation": "lantern",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ፌ",
+          "order": 5,
+          "sound": "fé",
+          "soundExample": {
+            "word": "fay",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ፌብሩዋሪ",
+            "translation": "February",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ፍ",
+          "order": 6,
+          "sound": "f",
+          "soundExample": {
+            "word": "leaf",
+            "underlineStart": 3,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ፍቅር",
+            "translation": "love",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "f"
+          ]
+        },
+        {
+          "fidel": "ፎ",
+          "order": 7,
+          "sound": "fo",
+          "soundExample": {
+            "word": "foam",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ፎቶ",
+            "translation": "photo",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    },
+    {
+      "base": "ፐ",
+      "sound": "p",
+      "orders": [
+        {
+          "fidel": "ፐ",
+          "order": 1,
+          "sound": "pe",
+          "soundExample": {
+            "word": "pup",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ፐርሰንት",
+            "translation": "percent",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ፑ",
+          "order": 2,
+          "sound": "pu",
+          "soundExample": {
+            "word": "pool",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ፑማ",
+            "translation": "Puma (brand)",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ፒ",
+          "order": 3,
+          "sound": "pi",
+          "soundExample": {
+            "word": "pea",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ፒያኖ",
+            "translation": "piano",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ፓ",
+          "order": 4,
+          "sound": "pa",
+          "soundExample": {
+            "word": "palm",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ፓስፖርት",
+            "translation": "passport",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ፔ",
+          "order": 5,
+          "sound": "pé",
+          "soundExample": {
+            "word": "pay",
+            "underlineStart": 0,
+            "underlineLength": 3
+          },
+          "wordExample": {
+            "word": "ፔንሲል",
+            "translation": "pencil",
+            "fidelIndex": 0
+          }
+        },
+        {
+          "fidel": "ፕ",
+          "order": 6,
+          "sound": "p",
+          "soundExample": {
+            "word": "cup",
+            "underlineStart": 2,
+            "underlineLength": 1
+          },
+          "wordExample": {
+            "word": "ፕሮግራም",
+            "translation": "program",
+            "fidelIndex": 0
+          },
+          "ipaAlternatives": [
+            "p"
+          ]
+        },
+        {
+          "fidel": "ፖ",
+          "order": 7,
+          "sound": "po",
+          "soundExample": {
+            "word": "pole",
+            "underlineStart": 0,
+            "underlineLength": 2
+          },
+          "wordExample": {
+            "word": "ፖስታ",
+            "translation": "mail",
+            "fidelIndex": 0
+          }
+        }
+      ]
+    }
+  ]
+}

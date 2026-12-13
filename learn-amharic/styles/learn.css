@@ -1,0 +1,273 @@
+.select-box {
+    display: block;
+    margin: 10px 0;
+    text-align: center;
+}
+.select-box h2 {
+    font-size: 1.3em;
+}
+select {
+    padding: 3px;
+    width: 200px;
+    margin-left: 10px;
+    color: var(--primary-color);
+}
+p {
+    text-align: center;
+}
+
+#learn-content:empty {
+    min-height: 1060px;
+}
+
+.fidel-chart {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    align-items: start;
+}
+.fidel-chart table {
+    width: 100%;
+    table-layout: fixed;
+}
+table {
+    text-align: center;
+    justify-self: center;
+    border-collapse: collapse;
+    max-width: 400px;
+}
+table th, table td {
+    border: 1px solid #000;
+    padding: 5px;
+}
+table th {
+    background-color: var(--primary-color);
+    color: var(--accent2-color);
+}
+table thead tr th:nth-child(1) {
+    background-color: #000;
+}
+tbody {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+.fidel-chart table:nth-child(2) thead {
+    display: none;
+}
+td.fidel {
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+td.fidel:hover {
+    background-color: #8883;
+}
+
+#fidel-modal {
+    align-self: center;
+    justify-self: center;
+    width: 350px;
+    border: 1px solid var(--primary-color);
+    border-radius: 10px;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    box-shadow: 0 8px 25px #0004;
+}
+#fidel-modal::backdrop {
+    background-color: #0008;
+    backdrop-filter: blur(3px);
+}
+.close-modal {
+    background: none;
+    border: none;
+    color: var(--secondary-color);
+    font-size: 1.8em;
+    padding: 0 5px;
+}
+.selected-fidel {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    text-align: center;
+    padding: 10px;
+}
+.selected-fidel p {
+    margin: 0;
+    color: var(--accent2-color);
+    font-size: 1.3em;
+}
+.fidel-information {
+    padding: 10px 20px;
+}
+.fidel-information p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    text-align: right;
+    margin: 0;
+    border-bottom: 1px solid #8884;
+}
+.fidel-information strong {
+    text-align: left;
+    margin-right: auto;
+}
+.fidel-information u {
+    text-decoration-color: var(--accent1-color);
+}
+.close-modal {
+    display: block;
+    width: calc(100% - 40px);
+    margin: 10px 20px 20px;
+    padding: 10px;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: 1px solid var(--primary-color);
+    border-radius: 5px;
+    font-size: 1em;
+}
+.close-modal:hover {
+    background-color: var(--accent2-color);
+    color: var(--primary-color);
+}
+
+.content {
+    padding-bottom: 20px;
+}
+
+.flashcard {
+    border: 1px solid #000;
+    max-width: 300px;
+    background-color: var(--primary-color);
+    margin: 0 auto;
+    border-radius: 10px;
+}
+.flashcard p {
+    font-size: 1.6em;
+    padding: 5px;
+    color: var(--accent2-color);
+}
+.front p, .back p {
+    font-size: 1.5em;
+    padding: 5px;
+    color: var(--secondary-color);
+}
+.front, .back {
+    text-align: center;
+}
+.flashcard button {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    border: 1px solid #000;
+    padding: 5px;
+    border-radius: 5px;
+}
+.flip-button {
+    margin: 10px 0;
+}
+.card-controls {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    padding: 5px;
+}
+
+.search-container {
+    display: flex;
+    width: 90%;
+    max-width: 450px;
+    margin: 20px auto;
+}
+#vocab-search-input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid var(--primary-color);
+    border-radius: 8px 0 0 8px;
+    color: var(--primary-color);
+}
+#vocab-search-button {
+    padding: 10px 15px;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: 1px solid var(--primary-color);
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+}
+#vocab-search-button:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+#search-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin: 15px auto;
+    padding: 0 10px;
+    max-width: 800px;
+}
+.search-tag {
+    padding: 6px 14px;
+    border: 1px solid var(--primary-color);
+    border-radius: 20px;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    font-size: 0.9em;
+    cursor: pointer;
+    transition: background-color 0.15s, color 0.15s;
+}
+.search-tag:hover {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+#vocab-search-results {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 10px;
+}
+.search-result {
+    border: 1px solid var(--secondary-color);
+    border-radius: 10px;
+    background-color: var(--primary-color);
+    width: 250px;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+    text-align: center;
+}
+.search-result * {
+    color: var(--secondary-color);
+}
+.search-result h3 {
+    font-size: 1.8em;
+    margin: 5px 0;
+}
+.search-result p {
+    margin: 5px 0;
+}
+
+@media screen and (min-width: 600px) {
+    #learn-content:empty {
+        min-height: 530px;
+    }
+
+    .select-box {
+        display: flex;
+        margin: 10px 0;
+        align-items: center;
+        justify-self: center;
+    }
+
+    .fidel-chart {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .fidel-chart table:nth-child(2) thead {
+        display: table-header-group;
+    }
+}

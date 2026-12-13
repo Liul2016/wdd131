@@ -1,0 +1,23 @@
+.home-card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--secondary-color);
+    padding: 20px;
+    margin: 20px 0;
+    background-color: var(--primary-color);
+    border-radius: 10px;
+}
+.home-card h3, .home-card p {
+    color: var(--secondary-color);
+}
+.home-card a {
+    color: var(--accent2-color);
+    align-self: flex-end;
+}
+
+@media screen and (min-width: 600px) {
+    #home-cards {
+        display: flex;
+        gap: 20px;
+    }
+}

@@ -1,0 +1,358 @@
+{
+  "vocab": [
+    {
+      "amharic": "ሰላም",
+      "pronunciation": "Selam",
+      "english": "Peace",
+      "tags": [
+        "Greetings"
+      ]
+    },
+    {
+      "amharic": "ስም",
+      "pronunciation": "Sim",
+      "english": "Name",
+      "tags": [
+        "Introductions"
+      ]
+    },
+    {
+      "amharic": "እንዴት",
+      "pronunciation": "Endet",
+      "english": "How",
+      "tags": [
+        "Greetings"
+      ]
+    },
+    {
+      "amharic": "ደህና",
+      "pronunciation": "Dehna",
+      "english": "Fine/safe",
+      "tags": [
+        "Greetings"
+      ]
+    },
+    {
+      "amharic": "ወንድም",
+      "pronunciation": "Wendem",
+      "english": "Brother",
+      "tags": [
+        "Family"
+      ]
+    },
+    {
+      "amharic": "እህት",
+      "pronunciation": "Ehit",
+      "english": "Sister",
+      "tags": [
+        "Family"
+      ]
+    },
+    {
+      "amharic": "እናት",
+      "pronunciation": "Enat",
+      "english": "Mother",
+      "tags": [
+        "Family"
+      ]
+    },
+    {
+      "amharic": "አባት",
+      "pronunciation": "Abat",
+      "english": "Father",
+      "tags": [
+        "Family"
+      ]
+    },
+    {
+      "amharic": "አክስት",
+      "pronunciation": "Akist",
+      "english": "Aunt",
+      "tags": [
+        "Family"
+      ]
+    },
+    {
+      "amharic": "አጎት",
+      "pronunciation": "Agot",
+      "english": "Uncle",
+      "tags": [
+        "Family"
+      ]
+    },
+    {
+      "amharic": "አያት",
+      "pronunciation": "Ayat",
+      "english": "Grandparent",
+      "tags": [
+        "Family"
+      ]
+    },
+    {
+      "amharic": "ስንት",
+      "pronunciation": "Sint",
+      "english": "How many/much",
+      "tags": [
+        "Numbers"
+      ]
+    },
+    {
+      "amharic": "አንድ",
+      "pronunciation": "And",
+      "english": "One",
+      "tags": [
+        "Numbers"
+      ]
+    },
+    {
+      "amharic": "ሁለት",
+      "pronunciation": "Hulet",
+      "english": "Two",
+      "tags": [
+        "Numbers"
+      ]
+    },
+    {
+      "amharic": "ሶስት",
+      "pronunciation": "Sost",
+      "english": "Three",
+      "tags": [
+        "Numbers"
+      ]
+    },
+    {
+      "amharic": "አራት",
+      "pronunciation": "Arat",
+      "english": "Four",
+      "tags": [
+        "Numbers"
+      ]
+    },
+    {
+      "amharic": "አምስት",
+      "pronunciation": "Amist",
+      "english": "Five",
+      "tags": [
+        "Numbers"
+      ]
+    },
+    {
+      "amharic": "ስድስት",
+      "pronunciation": "Sidist",
+      "english": "Six",
+      "tags": [
+        "Numbers"
+      ]
+    },
+    {
+      "amharic": "ሰባት",
+      "pronunciation": "Sebat",
+      "english": "Seven",
+      "tags": [
+        "Numbers"
+      ]
+    },
+    {
+      "amharic": "ስምንት",
+      "pronunciation": "Simint",
+      "english": "Eight",
+      "tags": [
+        "Numbers"
+      ]
+    },
+    {
+      "amharic": "ዘጠኝ",
+      "pronunciation": "Zetegn",
+      "english": "Nine",
+      "tags": [
+        "Numbers"
+      ]
+    },
+    {
+      "amharic": "አስር",
+      "pronunciation": "Asir",
+      "english": "Ten",
+      "tags": [
+        "Numbers"
+      ]
+    },
+    {
+      "amharic": "አዎ",
+      "pronunciation": "Awo",
+      "english": "Yes",
+      "tags": [
+        "Basic"
+      ]
+    },
+    {
+      "amharic": "አይ",
+      "pronunciation": "Ay",
+      "english": "No",
+      "tags": [
+        "Basic"
+      ]
+    },
+    {
+      "amharic": "ነው",
+      "pronunciation": "New",
+      "english": "It is",
+      "tags": [
+        "Basic"
+      ]
+    },
+    {
+      "amharic": "አይደለም",
+      "pronunciation": "Aydelem",
+      "english": "It is not",
+      "tags": [
+        "Basic"
+      ]
+    },
+    {
+      "amharic": "አመሰገናለሁ",
+      "pronunciation": "Amesegenalehu",
+      "english": "Thank you",
+      "tags": [
+        "Basic"
+      ]
+    },
+    {
+      "amharic": "እወድሃለሁ",
+      "pronunciation": "Ewedehalehu",
+      "english": "I love you(m)",
+      "tags": [
+        "Basic"
+      ]
+    },
+    {
+      "amharic": "እወድሻለሁ",
+      "pronunciation": "Ewedeshalehu",
+      "english": "I love you(f)",
+      "tags": [
+        "Basic"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "amharic": "ሰላም ነው?",
+      "pronunciation": "Selam new?",
+      "english": "Hello (lit. is it peace?)",
+      "tags": [
+        "Greetings"
+      ]
+    },
+    {
+      "amharic": "እንዴት ነህ?",
+      "pronunciation": "Endet neh?",
+      "english": "How are you(m)?",
+      "tags": [
+        "Greetings"
+      ]
+    },
+    {
+      "amharic": "እንዴት ነሽ?",
+      "pronunciation": "Endet nesh?",
+      "english": "How are you(f)?",
+      "tags": [
+        "Greetings"
+      ]
+    },
+    {
+      "amharic": "እንዴት ናችሁ?",
+      "pronunciation": "Endet nachu?",
+      "english": "How are you(p)?",
+      "tags": [
+        "Greetings"
+      ]
+    },
+    {
+      "amharic": "ስምህ ማነው?",
+      "pronunciation": "Simh manew?",
+      "english": "What is your(m) name?",
+      "tags": [
+        "Introductions"
+      ]
+    },
+    {
+      "amharic": "ስምሽ ማነው?",
+      "pronunciation": "Simish manew?",
+      "english": "What is your(f) name?",
+      "tags": [
+        "Introductions"
+      ]
+    },
+    {
+      "amharic": "እንዴት አደርክ?",
+      "pronunciation": "Endet aderk?",
+      "english": "Good morning (lit. how did you(m) spend the night?)",
+      "tags": [
+        "Greetings"
+      ]
+    },
+    {
+      "amharic": "እንዴት አደርሽ?",
+      "pronunciation": "Endet adersh?",
+      "english": "Good morning (lit. how did you(f) spend the night?)",
+      "tags": [
+        "Greetings"
+      ]
+    },
+    {
+      "amharic": "ደህና አደር",
+      "pronunciation": "Dehna ader",
+      "english": "Good night (m) (lit. spend the night well)",
+      "tags": [
+        "End of conversations"
+      ]
+    },
+    {
+      "amharic": "ደህና አደሪ",
+      "pronunciation": "Dehna aderi",
+      "english": "Good night (f) (lit. spend the night well)",
+      "tags": [
+        "End of conversations"
+      ]
+    },
+    {
+      "amharic": "ደህና አደሩ",
+      "pronunciation": "Dehna aderu",
+      "english": "Good night (p) (lit. spend the night well)",
+      "tags": [
+        "End of conversations"
+      ]
+    },
+    {
+      "amharic": "ደህና ሁን",
+      "pronunciation": "Dehna hun",
+      "english": "Bye (lit. be well (m))",
+      "tags": [
+        "End of conversations"
+      ]
+    },
+    {
+      "amharic": "ደህና ሁኚ",
+      "pronunciation": "Dehna hugni",
+      "english": "Bye (lit. be well (f))",
+      "tags": [
+        "End of conversations"
+      ]
+    },
+    {
+      "amharic": "ደህና ሁኑ",
+      "pronunciation": "Dehna hunu",
+      "english": "Bye (lit. be well (p))",
+      "tags": [
+        "End of conversations"
+      ]
+    },
+    {
+      "amharic": "ቻዎ",
+      "pronunciation": "Chawo",
+      "english": "Bye",
+      "tags": [
+        "End of conversations"
+      ]
+    }
+  ]
+}
