@@ -123,6 +123,27 @@
     background-color: var(--accent2-color);
 }
 
+#answer-form label[for="free-response-answer"] {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+#answer-form input[type="text"] {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 2px solid var(--primary-color);
+    border-radius: 5px;
+    background-color: var(--accent2-color);
+    color: var(--primary-color);
+    font-size: 1.1rem;
+}
+#answer-form input[type="text"]:focus-visible {
+    outline: 3px solid var(--accent1-color);
+    outline-offset: 2px;
+}
+
 #quiz-completed-card {
     text-align: center;
     max-width: 460px;
@@ -135,6 +156,7 @@
     background-color: var(--secondary-color);
     font-size: 1.2em;
 }
+
 
 @media screen and (min-width: 600px){
     #menu-modal {

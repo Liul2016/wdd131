@@ -285,6 +285,7 @@ function displayResults() {
             </div>
         </div>
     `;
+    document.getElementById('practice-score').innerHTML="";
 }
 
 /* ========================================
